@@ -1,0 +1,7583 @@
+[
+  {
+    "name": "Parker Washington",
+    "team": "JAX",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Salvon Ahmed",
+    "team": "CHI",
+    "draft": 2020,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "CeeDee Lamb",
+    "team": "DAL",
+    "draft": 2020,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Bucky Irving",
+    "team": "TB",
+    "draft": 2024,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kendall Milton",
+    "team": "CIN",
+    "draft": 2024,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jerry Jeudy",
+    "team": "CLE",
+    "draft": 2020,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tyren Montgomery",
+    "team": "TEN",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jacob Cowing",
+    "team": "SF",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kayshon Boutte",
+    "team": "NE",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Omarion Hampton",
+    "team": "LAC",
+    "draft": 2025,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jaleel McLaughlin",
+    "team": "DEN",
+    "draft": 2023,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Adam Randall",
+    "team": "BAL",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Devontez Walker",
+    "team": "BAL",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Behren Morton",
+    "team": "NE",
+    "draft": 2026,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Oronde Gadsden",
+    "team": "LAC",
+    "draft": 2025,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "LaJohntay Wester",
+    "team": "BAL",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kyle Pitts",
+    "team": "ATL",
+    "draft": 2021,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "E.J. Jenkins",
+    "team": "PHI",
+    "draft": 2023,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Joe Flacco",
+    "team": "CIN",
+    "draft": 2008,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Lincoln Pare",
+    "team": "IND",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Mo Alie-Cox",
+    "team": "IND",
+    "draft": 2017,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Josh Kelly",
+    "team": "HOU",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jake Tonges",
+    "team": "SF",
+    "draft": 2022,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Ke'Shawn Williams",
+    "team": "CIN",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Brycen Tremayne",
+    "team": "CAR",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Pierre Strong",
+    "team": "GB",
+    "draft": 2022,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Donaven McCulley",
+    "team": "MIA",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Davis Mills",
+    "team": "HOU",
+    "draft": 2021,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Ameer Abdullah",
+    "team": "JAX",
+    "draft": 2015,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Drew Lock",
+    "team": "SEA",
+    "draft": 2019,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Mac Dalena",
+    "team": "BUF",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Audric Estime",
+    "team": "NO",
+    "draft": 2024,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Dak Prescott",
+    "team": "DAL",
+    "draft": 2016,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Antonio Williams",
+    "team": "WAS",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Matthew Stafford",
+    "team": "LAR",
+    "draft": 2009,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Johnny Wilson",
+    "team": "PHI",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Khalil Shakir",
+    "team": "BUF",
+    "draft": 2022,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Noah Gray",
+    "team": "KC",
+    "draft": 2021,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Joe Milton",
+    "team": "DAL",
+    "draft": 2024,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Corey Rucker",
+    "team": "LV",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Justice Hill",
+    "team": "BAL",
+    "draft": 2019,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jamaal Pritchett",
+    "team": "NYJ",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Colston Loveland",
+    "team": "CHI",
+    "draft": 2025,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "James Cook",
+    "team": "BUF",
+    "draft": 2022,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jaden Nixon",
+    "team": "GB",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jahan Dotson",
+    "team": "ATL",
+    "draft": 2022,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Robert Henry",
+    "team": "WAS",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Efton Chism",
+    "team": "NE",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jauan Jennings",
+    "team": "MIN",
+    "draft": 2020,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Rachaad White",
+    "team": "WAS",
+    "draft": 2022,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Malik Washington",
+    "team": "MIA",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kyron Drones",
+    "team": "GB",
+    "draft": 2026,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Sam Darnold",
+    "team": "SEA",
+    "draft": 2018,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Charlie Jones",
+    "team": "CIN",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Andy Dalton",
+    "team": "PHI",
+    "draft": 2011,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jayden Reed",
+    "team": "GB",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jason Brownlee",
+    "team": "KC",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Gee Scott",
+    "team": "NYJ",
+    "draft": 2025,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Chris Brooks",
+    "team": "GB",
+    "draft": 2023,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Dylan Laube",
+    "team": "LV",
+    "draft": 2024,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Andrew Beck",
+    "team": "NYJ",
+    "draft": 2019,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Quez Watkins",
+    "team": "PHI",
+    "draft": 2020,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jaden Smith",
+    "team": "DAL",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Cade Otton",
+    "team": "TB",
+    "draft": 2022,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kenny Fletcher",
+    "team": "TB",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Brenden Bates",
+    "team": "CLE",
+    "draft": 2024,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "CJ Williams",
+    "team": "JAX",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "CJ Daniels",
+    "team": "LAR",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "E.J. Williams",
+    "team": "LV",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kimani Vidal",
+    "team": "LAC",
+    "draft": 2024,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Josh Cuevas",
+    "team": "BAL",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jerand Bradley",
+    "team": "LAC",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jack Endries",
+    "team": "CIN",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Ko Kieft",
+    "team": "TB",
+    "draft": 2022,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jaxon Smith-Njigba",
+    "team": "SEA",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Lew Nichols",
+    "team": "PIT",
+    "draft": 2023,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Isaiah Davis",
+    "team": "NYJ",
+    "draft": 2024,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jaylen Waddle",
+    "team": "DEN",
+    "draft": 2021,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jahdae Walker",
+    "team": "CHI",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jacardia Wright",
+    "team": "SEA",
+    "draft": 2025,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Noah Thomas",
+    "team": "CIN",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Brenen Thompson",
+    "team": "LAC",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Justin Joly",
+    "team": "DEN",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Daniel Jones",
+    "team": "IND",
+    "draft": 2019,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Eli Raridon",
+    "team": "NE",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Miles Davis",
+    "team": "CAR",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "T.J. Hockenson",
+    "team": "MIN",
+    "draft": 2019,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "TreVeyon Henderson",
+    "team": "NE",
+    "draft": 2025,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Miles Kitselman",
+    "team": "DET",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Miller Moss",
+    "team": "CHI",
+    "draft": 2026,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Elijah Sarratt",
+    "team": "BAL",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Isaac TeSlaa",
+    "team": "DET",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "D'Andre Swift",
+    "team": "CHI",
+    "draft": 2020,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Geno Smith",
+    "team": "NYJ",
+    "draft": 2013,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Corey Kiner",
+    "team": "ARI",
+    "draft": 2025,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tua Tagovailoa",
+    "team": "ATL",
+    "draft": 2020,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Devin Singletary",
+    "team": "NYG",
+    "draft": 2019,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jabari Small",
+    "team": "DET",
+    "draft": 2024,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Caullin Lacy",
+    "team": "NYJ",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jalen Hurts",
+    "team": "PHI",
+    "draft": 2020,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Omari Evans",
+    "team": "KC",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Zach Wilson",
+    "team": "NO",
+    "draft": 2021,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Elijah Mitchell",
+    "team": "PHI",
+    "draft": 2021,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Ladd McConkey",
+    "team": "LAC",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Demond Claiborne",
+    "team": "MIN",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Ricky White",
+    "team": "SEA",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Brian Robinson",
+    "team": "ATL",
+    "draft": 2022,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Dae'Quan Wright",
+    "team": "PHI",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jake Browning",
+    "team": "TB",
+    "draft": 2019,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Sam Ehlinger",
+    "team": "DEN",
+    "draft": 2021,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "DeaMonte Trayanum",
+    "team": "NYJ",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Rome Odunze",
+    "team": "CHI",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Michael Wilson",
+    "team": "ARI",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Xavier Loyd",
+    "team": "KC",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jordan Love",
+    "team": "GB",
+    "draft": 2020,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Keelan Marion",
+    "team": "ATL",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Braxton Berrios",
+    "team": "NYG",
+    "draft": 2018,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "John Metchie",
+    "team": "CAR",
+    "draft": 2022,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "John Michael Gyllenborg",
+    "team": "KC",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Erick All",
+    "team": "CIN",
+    "draft": 2024,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Nick Westbrook-Ikhine",
+    "team": "IND",
+    "draft": 2020,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Sincere Brown",
+    "team": "LAC",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kalif Raymond",
+    "team": "CHI",
+    "draft": 2016,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Lucky Jackson",
+    "team": "DET",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Hendon Hooker",
+    "team": "TEN",
+    "draft": 2023,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Chris Godwin",
+    "team": "TB",
+    "draft": 2017,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Max Bredeson",
+    "team": "MIN",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Dawson Knox",
+    "team": "BUF",
+    "draft": 2019,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Simi Fehoko",
+    "team": "ARI",
+    "draft": 2021,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Chandler Brayboy",
+    "team": "JAX",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "K.J. Osborn",
+    "team": "TEN",
+    "draft": 2020,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Xavier Weaver",
+    "team": "ARI",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Josh Johnson",
+    "team": "CIN",
+    "draft": 2008,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Athan Kaliakmanis",
+    "team": "WAS",
+    "draft": 2026,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jack Velling",
+    "team": "ATL",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Will Mallory",
+    "team": "IND",
+    "draft": 2023,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Thomas Gordon",
+    "team": "DET",
+    "draft": 2025,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Isiah Pacheco",
+    "team": "DET",
+    "draft": 2022,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kirk Cousins",
+    "team": "LV",
+    "draft": 2012,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jake Ferguson",
+    "team": "DAL",
+    "draft": 2022,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Luke Farrell",
+    "team": "SF",
+    "draft": 2021,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Le'Meke Brockington",
+    "team": "ATL",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Colton Dowell",
+    "team": "SF",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Brady Russell",
+    "team": "SEA",
+    "draft": 2023,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Trey Benson",
+    "team": "ARI",
+    "draft": 2024,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jimmy Holiday",
+    "team": "KC",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kole Wilson",
+    "team": "CLE",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jake Bobo",
+    "team": "SEA",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Isaiah Likely",
+    "team": "NYG",
+    "draft": 2022,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Patrick Mahomes",
+    "team": "KC",
+    "draft": 2017,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Demarcus Robinson",
+    "team": "SF",
+    "draft": 2016,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Isaiah Williams",
+    "team": "NYJ",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Shedeur Sanders",
+    "team": "CLE",
+    "draft": 2025,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Ja'Marr Chase",
+    "team": "CIN",
+    "draft": 2021,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Brady Boyd",
+    "team": "JAX",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Grant Calcaterra",
+    "team": "PHI",
+    "draft": 2022,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Calvin Austin",
+    "team": "NYG",
+    "draft": 2022,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Austin Trammell",
+    "team": "JAX",
+    "draft": 2021,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Dyami Brown",
+    "team": "WAS",
+    "draft": 2021,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jaren Kanak",
+    "team": "TEN",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jacob Clark",
+    "team": "LV",
+    "draft": 2026,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jalen Tolbert",
+    "team": "MIA",
+    "draft": 2022,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Justin Herbert",
+    "team": "LAC",
+    "draft": 2020,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Denzel Mims",
+    "team": "DAL",
+    "draft": 2020,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Malik Turner",
+    "team": "SF",
+    "draft": 2018,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tee Higgins",
+    "team": "CIN",
+    "draft": 2020,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Sam LaPorta",
+    "team": "DET",
+    "draft": 2023,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Garrett Greene",
+    "team": "TB",
+    "draft": 2025,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Maurice Alexander",
+    "team": "CHI",
+    "draft": 2022,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jamari Thrash",
+    "team": "CLE",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Myles Montgomery",
+    "team": "NE",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Luke Floriea",
+    "team": "CLE",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Cameron Ross",
+    "team": "DEN",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jacob Saylors",
+    "team": "DET",
+    "draft": 2023,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Britain Covey",
+    "team": "PHI",
+    "draft": 2022,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "DeMario Douglas",
+    "team": "NE",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jalen Nailor",
+    "team": "LV",
+    "draft": 2022,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Case Keenum",
+    "team": "CHI",
+    "draft": 2012,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Luther Burden",
+    "team": "CHI",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Dontayvion Wicks",
+    "team": "PHI",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Montorie Foster",
+    "team": "SEA",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Brashard Smith",
+    "team": "KC",
+    "draft": 2025,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Lamar Jackson",
+    "team": "BAL",
+    "draft": 2018,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Devonte Ross",
+    "team": "LAC",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Joey Aguilar",
+    "team": "JAX",
+    "draft": 2026,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Eli Stowers",
+    "team": "PHI",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jalen McMillan",
+    "team": "TB",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "RJ Maryland",
+    "team": "GB",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jeremy McNichols",
+    "team": "WAS",
+    "draft": 2017,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Dalevon Campbell",
+    "team": "LAC",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Sean Clifford",
+    "team": "CIN",
+    "draft": 2023,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Davante Adams",
+    "team": "LAR",
+    "draft": 2014,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Aaron Rodgers",
+    "team": "PIT",
+    "draft": 2005,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Bryson Nesbit",
+    "team": "MIN",
+    "draft": 2025,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Brenton Strange",
+    "team": "JAX",
+    "draft": 2023,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tyler Shough",
+    "team": "NO",
+    "draft": 2025,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tyrod Taylor",
+    "team": "GB",
+    "draft": 2011,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Ben Patterson",
+    "team": "JAX",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Baker Mayfield",
+    "team": "TB",
+    "draft": 2018,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "James Conner",
+    "team": "ARI",
+    "draft": 2017,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Khalil Dinkins",
+    "team": "SF",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jeremy Ruckert",
+    "team": "NYJ",
+    "draft": 2022,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Mason Pline",
+    "team": "KC",
+    "draft": 2024,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tyler Warren",
+    "team": "IND",
+    "draft": 2025,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Mark Gronowski",
+    "team": "MIA",
+    "draft": 2026,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Dohnte Meyers",
+    "team": "CIN",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Lawrence Cager",
+    "team": "WAS",
+    "draft": 2020,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kenyon Sadiq",
+    "team": "NYJ",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Sean Tucker",
+    "team": "TB",
+    "draft": 2023,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Michael Carter",
+    "team": "TEN",
+    "draft": 2021,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Christian Watson",
+    "team": "GB",
+    "draft": 2022,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Nathan Carter",
+    "team": "ATL",
+    "draft": 2025,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Will Levis",
+    "team": "TEN",
+    "draft": 2023,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tre' Harris",
+    "team": "LAC",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jakobi Meyers",
+    "team": "JAX",
+    "draft": 2019,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Dontae Fleming",
+    "team": "MIN",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Isaac Guerendo",
+    "team": "SF",
+    "draft": 2024,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Dean Patterson",
+    "team": "TB",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Carson Beck",
+    "team": "ARI",
+    "draft": 2026,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Gavin Bartholomew",
+    "team": "MIN",
+    "draft": 2025,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tyler Higbee",
+    "team": "LAR",
+    "draft": 2016,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jordan Moore",
+    "team": "CIN",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Ricky Pearsall",
+    "team": "SF",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Emeka Egbuka",
+    "team": "TB",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Lake McRee",
+    "team": "PIT",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Nico Collins",
+    "team": "HOU",
+    "draft": 2021,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Anthony Smith",
+    "team": "DAL",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Bryce Young",
+    "team": "CAR",
+    "draft": 2023,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Terrance Ferguson",
+    "team": "LAR",
+    "draft": 2025,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Ronnie Bell",
+    "team": "NO",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Josh Oliver",
+    "team": "MIN",
+    "draft": 2019,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jordan Mason",
+    "team": "MIN",
+    "draft": 2022,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Gregory Desrosiers",
+    "team": "LAC",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Luke McCaffrey",
+    "team": "WAS",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Caleb Douglas",
+    "team": "MIA",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Rico Dowdle",
+    "team": "PIT",
+    "draft": 2020,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Mason Tipton",
+    "team": "NO",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Dontae McMillan",
+    "team": "BAL",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Roman Wilson",
+    "team": "PIT",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tyler Huntley",
+    "team": "BAL",
+    "draft": 2020,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Caleb Lohner",
+    "team": "DEN",
+    "draft": 2025,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "George Pickens",
+    "team": "DAL",
+    "draft": 2022,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Treylon Burks",
+    "team": "WAS",
+    "draft": 2022,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tommy Tremble",
+    "team": "CAR",
+    "draft": 2021,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tucker Kraft",
+    "team": "GB",
+    "draft": 2023,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Theo Johnson",
+    "team": "NYG",
+    "draft": 2024,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Braelon Allen",
+    "team": "NYJ",
+    "draft": 2024,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jordan Hudson",
+    "team": "DAL",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Elijah Moore",
+    "team": "PHI",
+    "draft": 2021,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Zaire Mitchell-Paden",
+    "team": "NO",
+    "draft": 2022,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Garrett Wilson",
+    "team": "NYJ",
+    "draft": 2022,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Keaton Mitchell",
+    "team": "LAC",
+    "draft": 2023,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Chris Bell",
+    "team": "MIA",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Chris Blair",
+    "team": "ATL",
+    "draft": 2021,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tahj Brooks",
+    "team": "CIN",
+    "draft": 2025,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Nate Boerkircher",
+    "team": "JAX",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tyler Badie",
+    "team": "DEN",
+    "draft": 2022,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Blake Corum",
+    "team": "LAR",
+    "draft": 2024,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Daniel Bellinger",
+    "team": "TEN",
+    "draft": 2022,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Elijah Tau-Tolliver",
+    "team": "BAL",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Lil'Jordan Humphrey",
+    "team": "DEN",
+    "draft": 2019,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Marcus Sanders",
+    "team": "MIN",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kaleb Johnson",
+    "team": "PIT",
+    "draft": 2025,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Treyton Welch",
+    "team": "NO",
+    "draft": 2024,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Woody Marks",
+    "team": "HOU",
+    "draft": 2025,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Cody Schrader",
+    "team": "DEN",
+    "draft": 2024,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "JuJu Smith-Schuster",
+    "team": "NYG",
+    "draft": 2017,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Skylar Thompson",
+    "team": "BAL",
+    "draft": 2022,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "British Brooks",
+    "team": "HOU",
+    "draft": 2024,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tim Jones",
+    "team": "JAX",
+    "draft": 2021,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Isaiah Neyor",
+    "team": "GB",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Haynes King",
+    "team": "CAR",
+    "draft": 2026,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Easton Stick",
+    "team": "IND",
+    "draft": 2019,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Mike Evans",
+    "team": "SF",
+    "draft": 2014,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tutu Atwell",
+    "team": "MIA",
+    "draft": 2021,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tyler Allgeier",
+    "team": "ARI",
+    "draft": 2022,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jimmy Horn",
+    "team": "CAR",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Michael Trigg",
+    "team": "DAL",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Julius Chestnut",
+    "team": "TEN",
+    "draft": 2022,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Layne Pryor",
+    "team": "HOU",
+    "draft": 2025,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Nikola Kalinic",
+    "team": "CHI",
+    "draft": 2022,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "RJ Harvey",
+    "team": "DEN",
+    "draft": 2025,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Bailey Zappe",
+    "team": "NYJ",
+    "draft": 2022,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Velus Jones",
+    "team": "SEA",
+    "draft": 2022,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Hunter Long",
+    "team": "JAX",
+    "draft": 2021,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Savion Williams",
+    "team": "GB",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kalif Jackson",
+    "team": "MIA",
+    "draft": 2021,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Eli Heidenreich",
+    "team": "PIT",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Bryce Oliver",
+    "team": "TEN",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Seth McGowan",
+    "team": "IND",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Dayton Wade",
+    "team": "BAL",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Irv Charles",
+    "team": "SEA",
+    "draft": 2022,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tim Patrick",
+    "team": "NYJ",
+    "draft": 2017,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Eli Pancol",
+    "team": "IND",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Cole Payton",
+    "team": "PHI",
+    "draft": 2026,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Evan Hull",
+    "team": "HOU",
+    "draft": 2023,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Ben Sinnott",
+    "team": "WAS",
+    "draft": 2024,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Derrick Henry",
+    "team": "BAL",
+    "draft": 2016,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Cam Ward",
+    "team": "TEN",
+    "draft": 2025,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jerome Ford",
+    "team": "WAS",
+    "draft": 2022,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tai Felton",
+    "team": "MIN",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Robbie Ouzts",
+    "team": "SEA",
+    "draft": 2025,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Devin Duvernay",
+    "team": "ARI",
+    "draft": 2020,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Puka Nacua",
+    "team": "LAR",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Dan Villari",
+    "team": "LAR",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Andrei Iosivas",
+    "team": "CIN",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tre Watson",
+    "team": "KC",
+    "draft": 2025,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Keleki Latu",
+    "team": "BUF",
+    "draft": 2025,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Malachi Corley",
+    "team": "CLE",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Calvin Ridley",
+    "team": "TEN",
+    "draft": 2018,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jack Stoll",
+    "team": "CLE",
+    "draft": 2021,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "De'Zhaun Stribling",
+    "team": "SF",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Brayden Willis",
+    "team": "SF",
+    "draft": 2023,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kenny Pickett",
+    "team": "CAR",
+    "draft": 2022,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Darnell Washington",
+    "team": "PIT",
+    "draft": 2023,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Will Shipley",
+    "team": "PHI",
+    "draft": 2024,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Chimere Dike",
+    "team": "TEN",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Marlin Klein",
+    "team": "HOU",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "A.J. Brown",
+    "team": "NE",
+    "draft": 2019,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Christian McCaffrey",
+    "team": "SF",
+    "draft": 2017,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Gunner Olszewski",
+    "team": "NYG",
+    "draft": 2019,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "JaQuae Jackson",
+    "team": "LAC",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Justin Fields",
+    "team": "KC",
+    "draft": 2021,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Saquon Barkley",
+    "team": "PHI",
+    "draft": 2018,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Hunter Dekkers",
+    "team": "NO",
+    "draft": 2025,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "James Mitchell",
+    "team": "CAR",
+    "draft": 2022,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Zach Horton",
+    "team": "DET",
+    "draft": 2025,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Ian Wheeler",
+    "team": "BUF",
+    "draft": 2024,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tony Pollard",
+    "team": "TEN",
+    "draft": 2019,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Michael Bandy",
+    "team": "DEN",
+    "draft": 2021,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Stephen Gosnell",
+    "team": "BUF",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "George Holani",
+    "team": "SEA",
+    "draft": 2024,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Dalen Cambre",
+    "team": "NYG",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Chris Brazzell",
+    "team": "CAR",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jaylin Lane",
+    "team": "WAS",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tre Tucker",
+    "team": "LV",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Ja'Mori Maclin",
+    "team": "BUF",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Trey McBride",
+    "team": "ARI",
+    "draft": 2022,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jadarian Price",
+    "team": "SEA",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Quintin Morris",
+    "team": "JAX",
+    "draft": 2021,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Davon Booth",
+    "team": "CLE",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Alec Pierce",
+    "team": "IND",
+    "draft": 2022,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Aaron Anderson",
+    "team": "CLE",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Sean McKeon",
+    "team": "IND",
+    "draft": 2020,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kedon Slovis",
+    "team": "ARI",
+    "draft": 2024,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Hunter Henry",
+    "team": "NE",
+    "draft": 2016,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Mitchell Trubisky",
+    "team": "TEN",
+    "draft": 2017,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Roman Hemby",
+    "team": "LV",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Trebor Pena",
+    "team": "JAX",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Trevor Lawrence",
+    "team": "JAX",
+    "draft": 2021,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jaxson Dart",
+    "team": "NYG",
+    "draft": 2025,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Chris Hilton",
+    "team": "WAS",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jaheim Bell",
+    "team": "PIT",
+    "draft": 2024,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Chase Curtis",
+    "team": "NYJ",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Evan Engram",
+    "team": "DEN",
+    "draft": 2017,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Harrison Wallace",
+    "team": "ARI",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jacory Croskey-Merritt",
+    "team": "WAS",
+    "draft": 2025,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Chris Manhertz",
+    "team": "NYG",
+    "draft": 2015,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Josh Williams",
+    "team": "TB",
+    "draft": 2025,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Teagan Quitoriano",
+    "team": "ARI",
+    "draft": 2022,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "J.J. McCarthy",
+    "team": "MIN",
+    "draft": 2024,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Sincere McCormick",
+    "team": "SF",
+    "draft": 2022,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Rashid Shaheed",
+    "team": "SEA",
+    "draft": 2022,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Malachi Fields",
+    "team": "NYG",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Olamide Zaccheaus",
+    "team": "ATL",
+    "draft": 2019,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jeff Caldwell",
+    "team": "KC",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Isaiah Hodgins",
+    "team": "NYG",
+    "draft": 2020,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Ashton Jeanty",
+    "team": "LV",
+    "draft": 2025,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jonathan Mingo",
+    "team": "DAL",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Riley Leonard",
+    "team": "IND",
+    "draft": 2025,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Mitchell Evans",
+    "team": "CAR",
+    "draft": 2025,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Terion Stewart",
+    "team": "KC",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Chris Rodriguez",
+    "team": "JAX",
+    "draft": 2023,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "CJ Donaldson",
+    "team": "NO",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Mecole Hardman",
+    "team": "BUF",
+    "draft": 2019,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "DJ Moore",
+    "team": "BUF",
+    "draft": 2018,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Antwane Wells",
+    "team": "ATL",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Dallas Goedert",
+    "team": "PHI",
+    "draft": 2018,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Traeshon Holden",
+    "team": "DAL",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Mason Kinsey",
+    "team": "TEN",
+    "draft": 2020,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kyron Hudson",
+    "team": "CHI",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Xavier Guillory",
+    "team": "BAL",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kaelon Black",
+    "team": "SF",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Ben Sims",
+    "team": "MIA",
+    "draft": 2023,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kaden Davis",
+    "team": "CHI",
+    "draft": 2022,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Louis Hansen",
+    "team": "HOU",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Ollie Gordon",
+    "team": "MIA",
+    "draft": 2025,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Robert Tonyan",
+    "team": "PIT",
+    "draft": 2017,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Eric Saubert",
+    "team": "SEA",
+    "draft": 2017,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Andrew Armstrong",
+    "team": "KC",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tyler Conklin",
+    "team": "DET",
+    "draft": 2018,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "KaVontae Turpin",
+    "team": "DAL",
+    "draft": 2022,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tyrone Tracy",
+    "team": "NYG",
+    "draft": 2024,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Max Brosmer",
+    "team": "MIN",
+    "draft": 2025,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Patrick Herbert",
+    "team": "JAX",
+    "draft": 2025,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Brandon Allen",
+    "team": "NYG",
+    "draft": 2016,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Rashee Rice",
+    "team": "KC",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Connor Bazelak",
+    "team": "TB",
+    "draft": 2025,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "De'Von Achane",
+    "team": "MIA",
+    "draft": 2023,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Marvin Mims",
+    "team": "DEN",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Michael Penix",
+    "team": "ATL",
+    "draft": 2024,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Carnell Tate",
+    "team": "TEN",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Mike Gesicki",
+    "team": "CIN",
+    "draft": 2018,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Amar Johnson",
+    "team": "LAC",
+    "draft": 2025,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Troy Franklin",
+    "team": "DEN",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jam Miller",
+    "team": "NE",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Nick Kallerup",
+    "team": "SEA",
+    "draft": 2025,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jeremiyah Love",
+    "team": "ARI",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jamal Haynes",
+    "team": "CIN",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Diego Pavia",
+    "team": "BAL",
+    "draft": 2026,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Dante Miller",
+    "team": "NYG",
+    "draft": 2024,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Adam Trautman",
+    "team": "DEN",
+    "draft": 2020,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kyle Dixon",
+    "team": "NE",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Joshua Pitsenberger",
+    "team": "HOU",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Bijan Robinson",
+    "team": "ATL",
+    "draft": 2023,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "DeVonta Smith",
+    "team": "PHI",
+    "draft": 2021,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Travis Hunter",
+    "team": "JAX",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tommy DeVito",
+    "team": "NE",
+    "draft": 2023,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Devin Neal",
+    "team": "NO",
+    "draft": 2025,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Will Howard",
+    "team": "PIT",
+    "draft": 2025,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Shane Buechele",
+    "team": "BUF",
+    "draft": 2021,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "DJ Rogers",
+    "team": "DAL",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tyler Goodson",
+    "team": "ATL",
+    "draft": 2022,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Bhayshul Tuten",
+    "team": "JAX",
+    "draft": 2025,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Nick Nash",
+    "team": "WAS",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jaydon Blue",
+    "team": "DAL",
+    "draft": 2025,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jalen Walthall",
+    "team": "NYJ",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Cody White",
+    "team": "SEA",
+    "draft": 2020,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Mario Williams",
+    "team": "LAR",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Drake London",
+    "team": "ATL",
+    "draft": 2022,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Malik Nabers",
+    "team": "NYG",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Mack Hollins",
+    "team": "NE",
+    "draft": 2017,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Octavian Smith",
+    "team": "BAL",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Malik McClain",
+    "team": "NYJ",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Marquise Brown",
+    "team": "PHI",
+    "draft": 2019,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Julian Hill",
+    "team": "NE",
+    "draft": 2023,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tay Martin",
+    "team": "DET",
+    "draft": 2022,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Will Pauling",
+    "team": "SF",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Thomas Fidone",
+    "team": "NYG",
+    "draft": 2025,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Anthony Hankerson",
+    "team": "MIA",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Stetson Bennett",
+    "team": "LAR",
+    "draft": 2023,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Anthony Richardson",
+    "team": "IND",
+    "draft": 2023,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Joe Burrow",
+    "team": "CIN",
+    "draft": 2020,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Xavier Worthy",
+    "team": "KC",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kameron Johnson",
+    "team": "TB",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Payne Durham",
+    "team": "TB",
+    "draft": 2023,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Davis Allen",
+    "team": "LAR",
+    "draft": 2023,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Aidan O'Connell",
+    "team": "LV",
+    "draft": 2023,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Elic Ayomanor",
+    "team": "TEN",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Mark Redman",
+    "team": "LAR",
+    "draft": 2025,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jimmy Kibble",
+    "team": "NE",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Blake Whiteheart",
+    "team": "CLE",
+    "draft": 2023,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Cash Jones",
+    "team": "ATL",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Zavier Scott",
+    "team": "MIN",
+    "draft": 2023,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jahmyr Gibbs",
+    "team": "DET",
+    "draft": 2023,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jared Goff",
+    "team": "DET",
+    "draft": 2016,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Cooper Kupp",
+    "team": "SEA",
+    "draft": 2017,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Trey Lance",
+    "team": "LAC",
+    "draft": 2021,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jack Bech",
+    "team": "LV",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Cortez Braham",
+    "team": "BAL",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Emmanuel Henderson",
+    "team": "SEA",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Brevin Jordan",
+    "team": "HOU",
+    "draft": 2021,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Hank Beatty",
+    "team": "TEN",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Anderson Castle",
+    "team": "IND",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Foster Moreau",
+    "team": "HOU",
+    "draft": 2019,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Chase Roberts",
+    "team": "LV",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Terrill Davis",
+    "team": "MIN",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Seydou Traore",
+    "team": "MIA",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jacob De Jesus",
+    "team": "KC",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Derius Davis",
+    "team": "LAC",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Feleipe Franks",
+    "team": "CAR",
+    "draft": 2021,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jameson Williams",
+    "team": "DET",
+    "draft": 2022,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Cedric Tillman",
+    "team": "CLE",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Darnell Mooney",
+    "team": "NYG",
+    "draft": 2020,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "George Kittle",
+    "team": "SF",
+    "draft": 2017,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Moliki Matavao",
+    "team": "NO",
+    "draft": 2025,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Gary Brightwell",
+    "team": "CIN",
+    "draft": 2021,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Marvin Harrison",
+    "team": "ARI",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Cameron Latu",
+    "team": "PHI",
+    "draft": 2023,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jameis Winston",
+    "team": "NYG",
+    "draft": 2015,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Marshall Lang",
+    "team": "MIN",
+    "draft": 2025,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kurtis Rourke",
+    "team": "SF",
+    "draft": 2025,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Reggie Gilliam",
+    "team": "NE",
+    "draft": 2020,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Josh Cameron",
+    "team": "JAX",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jared Wiley",
+    "team": "KC",
+    "draft": 2024,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Trevor Etienne",
+    "team": "CAR",
+    "draft": 2025,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Patrick Taylor",
+    "team": "SF",
+    "draft": 2020,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Ty Pezza",
+    "team": "BAL",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jha'Quan Jackson",
+    "team": "HOU",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Arian Smith",
+    "team": "NYJ",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Dan Chisena",
+    "team": "CAR",
+    "draft": 2020,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Albert Okwuegbunam",
+    "team": "LV",
+    "draft": 2020,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Joaquin Davis",
+    "team": "PIT",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Mante Morrow",
+    "team": "LAC",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Rodney Hammond",
+    "team": "DEN",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Ty Simpson",
+    "team": "LAR",
+    "draft": 2026,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Lan Larison",
+    "team": "NE",
+    "draft": 2025,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Brittain Brown",
+    "team": "CHI",
+    "draft": 2022,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Brock Purdy",
+    "team": "SF",
+    "draft": 2022,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jonathan Brady",
+    "team": "LV",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Rashad Rochelle",
+    "team": "SEA",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Zachariah Branch",
+    "team": "ATL",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Dont'e Thornton",
+    "team": "LV",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Dominic Lovett",
+    "team": "DET",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Brock Wright",
+    "team": "DET",
+    "draft": 2021,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Fernando Mendoza",
+    "team": "LV",
+    "draft": 2026,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Bryce Lance",
+    "team": "NO",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Brevyn Spann-Ford",
+    "team": "DAL",
+    "draft": 2024,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Quinshon Judkins",
+    "team": "CLE",
+    "draft": 2025,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jordan Watkins",
+    "team": "SF",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jeremiah Webb",
+    "team": "NE",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Terrace Marshall",
+    "team": "MIA",
+    "draft": 2021,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Shedrick Jackson",
+    "team": "LV",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kaytron Allen",
+    "team": "WAS",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Connor Heyward",
+    "team": "LV",
+    "draft": 2022,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Rohan Jones",
+    "team": "LAR",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kenneth Walker",
+    "team": "KC",
+    "draft": 2022,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Dalton Kincaid",
+    "team": "BUF",
+    "draft": 2023,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Odell Beckham",
+    "team": "NYG",
+    "draft": 2014,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Cam Grandy",
+    "team": "CIN",
+    "draft": 2024,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Damien Martinez",
+    "team": "GB",
+    "draft": 2025,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Amon-Ra St. Brown",
+    "team": "DET",
+    "draft": 2021,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Chris Oladokun",
+    "team": "KC",
+    "draft": 2022,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Dylan Drummond",
+    "team": "ATL",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Cyrus Allen",
+    "team": "KC",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Coleman Owen",
+    "team": "IND",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "DJ Uiagalelei",
+    "team": "LAC",
+    "draft": 2025,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Konata Mumpfield",
+    "team": "LAR",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Luke Musgrave",
+    "team": "GB",
+    "draft": 2023,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jaydn Ott",
+    "team": "KC",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Anthony Tyus",
+    "team": "CAR",
+    "draft": 2025,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Dameon Pierce",
+    "team": "PHI",
+    "draft": 2022,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jordyn Tyson",
+    "team": "NO",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "MarShawn Lloyd",
+    "team": "GB",
+    "draft": 2024,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Cade Klubnik",
+    "team": "NYJ",
+    "draft": 2026,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Cameron Dorner",
+    "team": "NE",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Samaje Perine",
+    "team": "CIN",
+    "draft": 2017,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Malick Meiga",
+    "team": "CAR",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Brady Cook",
+    "team": "NYJ",
+    "draft": 2025,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jordan Waters",
+    "team": "LAR",
+    "draft": 2025,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kene Nwangwu",
+    "team": "NYJ",
+    "draft": 2021,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jalen Virgil",
+    "team": "BUF",
+    "draft": 2022,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Camden Brown",
+    "team": "DAL",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jaylin Noel",
+    "team": "HOU",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Eric Gray",
+    "team": "NYG",
+    "draft": 2023,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kenny Yeboah",
+    "team": "ARI",
+    "draft": 2021,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Pat Bryant",
+    "team": "DEN",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Cole Kmet",
+    "team": "CHI",
+    "draft": 2020,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tetairoa McMillan",
+    "team": "CAR",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Omar Cooper",
+    "team": "NYJ",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Malik Heath",
+    "team": "ATL",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Nick DeGennaro",
+    "team": "NE",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tru Edwards",
+    "team": "LAR",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Ben Yurosek",
+    "team": "MIN",
+    "draft": 2025,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jaden Bradley",
+    "team": "WAS",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tejhaun Palmer",
+    "team": "ARI",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Bo Nix",
+    "team": "DEN",
+    "draft": 2024,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kenny Gainwell",
+    "team": "TB",
+    "draft": 2021,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Travis Etienne",
+    "team": "NO",
+    "draft": 2021,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Drew Sample",
+    "team": "CIN",
+    "draft": 2019,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Ben Skowronek",
+    "team": "PIT",
+    "draft": 2021,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Stone Smartt",
+    "team": "PHI",
+    "draft": 2022,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Vinny Anthony",
+    "team": "ATL",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Coleman Bennett",
+    "team": "CHI",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "CJ Dippre",
+    "team": "NE",
+    "draft": 2025,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tyjae Spears",
+    "team": "TEN",
+    "draft": 2023,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Rasheen Ali",
+    "team": "BAL",
+    "draft": 2024,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kyle Monangai",
+    "team": "CHI",
+    "draft": 2025,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Ronnie Rivers",
+    "team": "LAR",
+    "draft": 2022,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Michael Briscoe",
+    "team": "MIN",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Messiah Swinson",
+    "team": "GB",
+    "draft": 2024,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Matthew Caldwell",
+    "team": "LAR",
+    "draft": 2026,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tanner Conner",
+    "team": "NYG",
+    "draft": 2022,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Teddy Bridgewater",
+    "team": "DET",
+    "draft": 2014,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "E.J. Horton",
+    "team": "IND",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Barion Brown",
+    "team": "NO",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Emmett Johnson",
+    "team": "KC",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Gage Larvadain",
+    "team": "CLE",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Brian Thomas",
+    "team": "JAX",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "David Montgomery",
+    "team": "HOU",
+    "draft": 2019,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Omari Kelly",
+    "team": "CHI",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Scotty Miller",
+    "team": "CHI",
+    "draft": 2019,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Darius Cooper",
+    "team": "PHI",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Carlos Washington",
+    "team": "MIA",
+    "draft": 2023,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jonathon Brooks",
+    "team": "CAR",
+    "draft": 2024,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kyle Allen",
+    "team": "BUF",
+    "draft": 2018,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tory Horton",
+    "team": "SEA",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Dylan Sampson",
+    "team": "CLE",
+    "draft": 2025,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kejon Owens",
+    "team": "MIN",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Dane Key",
+    "team": "DEN",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "David Moore",
+    "team": "CAR",
+    "draft": 2017,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Ja'seem Reed",
+    "team": "CAR",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Cody Hardy",
+    "team": "NO",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jalon Daniels",
+    "team": "TB",
+    "draft": 2026,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jelani Woods",
+    "team": "NYJ",
+    "draft": 2022,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Reggie Virgil",
+    "team": "ARI",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Charlie Woerner",
+    "team": "ATL",
+    "draft": 2020,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Gunnar Helm",
+    "team": "TEN",
+    "draft": 2025,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Rashod Bateman",
+    "team": "BAL",
+    "draft": 2021,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kendric Pryor",
+    "team": "CIN",
+    "draft": 2022,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jacoby Jones",
+    "team": "WAS",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Cole Burgess",
+    "team": "PIT",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Dallen Bentley",
+    "team": "DEN",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Lance Mason",
+    "team": "SEA",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Ainias Smith",
+    "team": "CAR",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Xavier Gipson",
+    "team": "NYG",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Terry McLaurin",
+    "team": "WAS",
+    "draft": 2019,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Johnny Pascuzzi",
+    "team": "LAC",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Aaron Jones",
+    "team": "MIN",
+    "draft": 2017,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Christian Kirk",
+    "team": "SF",
+    "draft": 2018,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Raheim Sanders",
+    "team": "CLE",
+    "draft": 2025,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "AJ Henning",
+    "team": "MIA",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jalen Coker",
+    "team": "CAR",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Eric Rivers",
+    "team": "TB",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kendrick Bourne",
+    "team": "ARI",
+    "draft": 2017,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Mason Taylor",
+    "team": "NYJ",
+    "draft": 2025,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Cam Skattebo",
+    "team": "NYG",
+    "draft": 2025,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Xavier Hutchinson",
+    "team": "HOU",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "David Sills",
+    "team": "TB",
+    "draft": 2019,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "DeeJay Dallas",
+    "team": "JAX",
+    "draft": 2020,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Hakeem Butler",
+    "team": "DEN",
+    "draft": 2019,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jordan Whittington",
+    "team": "LAR",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Trevor Siemian",
+    "team": "ATL",
+    "draft": 2015,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Ian Thomas",
+    "team": "LV",
+    "draft": 2018,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tank Bigsby",
+    "team": "PHI",
+    "draft": 2023,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Zavion Thomas",
+    "team": "CHI",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "AJ Barner",
+    "team": "SEA",
+    "draft": 2024,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Carson Towt",
+    "team": "IND",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "J'Mari Taylor",
+    "team": "JAX",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kendre Miller",
+    "team": "NO",
+    "draft": 2023,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Joshua Palmer",
+    "team": "BUF",
+    "draft": 2021,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Rhamondre Stevenson",
+    "team": "NE",
+    "draft": 2021,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kyle Williams",
+    "team": "NE",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tarik Black",
+    "team": "DET",
+    "draft": 2021,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kyren Williams",
+    "team": "LAR",
+    "draft": 2022,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Romeo Doubs",
+    "team": "NE",
+    "draft": 2022,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Carson Wentz",
+    "team": "MIN",
+    "draft": 2016,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Graham Mertz",
+    "team": "HOU",
+    "draft": 2025,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Pat Freiermuth",
+    "team": "PIT",
+    "draft": 2021,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Dareke Young",
+    "team": "LV",
+    "draft": 2022,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Emari Demercado",
+    "team": "KC",
+    "draft": 2023,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Theo Wease",
+    "team": "MIA",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Cam Miller",
+    "team": "MIA",
+    "draft": 2025,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Dillon Gabriel",
+    "team": "CLE",
+    "draft": 2025,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Josh Whyle",
+    "team": "GB",
+    "draft": 2023,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Travis Vokolek",
+    "team": "ARI",
+    "draft": 2023,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Malik Willis",
+    "team": "MIA",
+    "draft": 2022,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Sione Vaki",
+    "team": "DET",
+    "draft": 2024,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jaylen Warren",
+    "team": "PIT",
+    "draft": 2022,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Spencer Rattler",
+    "team": "NO",
+    "draft": 2024,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Ty Chandler",
+    "team": "NO",
+    "draft": 2022,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Gardner Minshew",
+    "team": "ARI",
+    "draft": 2019,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jarrett Stidham",
+    "team": "DEN",
+    "draft": 2019,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kyle McCord",
+    "team": "GB",
+    "draft": 2025,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Sahmir Hagans",
+    "team": "IND",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Xavier Legette",
+    "team": "CAR",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Carson Steele",
+    "team": "PHI",
+    "draft": 2024,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Keon Coleman",
+    "team": "BUF",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Justin Shorter",
+    "team": "LV",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Frank Gore",
+    "team": "BUF",
+    "draft": 2024,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tanner Koziol",
+    "team": "JAX",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jake Briningstool",
+    "team": "KC",
+    "draft": 2025,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Noah Fant",
+    "team": "NO",
+    "draft": 2019,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Luke Lachey",
+    "team": "GB",
+    "draft": 2025,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Quinn Ewers",
+    "team": "MIA",
+    "draft": 2025,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Trent Sherfield",
+    "team": "BUF",
+    "draft": 2018,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Chase Brown",
+    "team": "CIN",
+    "draft": 2023,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Levi Wentz",
+    "team": "PIT",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Xavier Restrepo",
+    "team": "TEN",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Bo Melton",
+    "team": "GB",
+    "draft": 2022,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Colbie Young",
+    "team": "CIN",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Elijah Arroyo",
+    "team": "SEA",
+    "draft": 2025,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Mark Andrews",
+    "team": "BAL",
+    "draft": 2018,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jayden Higgins",
+    "team": "HOU",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tylan Wallace",
+    "team": "CLE",
+    "draft": 2021,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Michael Wortham",
+    "team": "JAX",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Garrett Nussmeier",
+    "team": "KC",
+    "draft": 2026,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Cornelius Johnson",
+    "team": "BAL",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Colson Yankoff",
+    "team": "WAS",
+    "draft": 2024,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kentrel Bullock",
+    "team": "CIN",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Austin Hooper",
+    "team": "ATL",
+    "draft": 2016,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Justin Jefferson",
+    "team": "MIN",
+    "draft": 2020,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tyrell Shavers",
+    "team": "BUF",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Ja'Tavion Sanders",
+    "team": "CAR",
+    "draft": 2024,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tanner McKee",
+    "team": "PHI",
+    "draft": 2023,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Durham Smythe",
+    "team": "BAL",
+    "draft": 2018,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Quentin Johnston",
+    "team": "LAC",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Nicholas Singleton",
+    "team": "TEN",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Isaiah Bond",
+    "team": "CLE",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Riley Nowakowski",
+    "team": "PIT",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Drake Dabney",
+    "team": "GB",
+    "draft": 2025,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Adonai Mitchell",
+    "team": "NYJ",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Hayden Rucci",
+    "team": "SF",
+    "draft": 2024,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Germie Bernard",
+    "team": "PIT",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tahj Washington",
+    "team": "MIA",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jaret Patterson",
+    "team": "LAC",
+    "draft": 2021,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "DJ Giddens",
+    "team": "IND",
+    "draft": 2025,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jordan James",
+    "team": "SF",
+    "draft": 2025,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Erik Ezukanma",
+    "team": "PHI",
+    "draft": 2022,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Chris Olave",
+    "team": "NO",
+    "draft": 2022,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Mike Washington",
+    "team": "LV",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Brenden Rice",
+    "team": "GB",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Josh Allen",
+    "team": "BUF",
+    "draft": 2018,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jackson Meeks",
+    "team": "DET",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Quentin Skinner",
+    "team": "BUF",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Josh Downs",
+    "team": "IND",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Anthony Gould",
+    "team": "IND",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kylen Granson",
+    "team": "TEN",
+    "draft": 2021,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kalel Mullings",
+    "team": "TEN",
+    "draft": 2025,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "David Martin-Robinson",
+    "team": "TEN",
+    "draft": 2024,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Dean Connors",
+    "team": "LAR",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Ty Johnson",
+    "team": "BUF",
+    "draft": 2019,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Brandon Aiyuk",
+    "team": "SF",
+    "draft": 2020,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "LeQuint Allen",
+    "team": "JAX",
+    "draft": 2025,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Zay Flowers",
+    "team": "BAL",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Greg Dulcich",
+    "team": "MIA",
+    "draft": 2022,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Brock Rechsteiner",
+    "team": "NO",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Harold Fannin",
+    "team": "CLE",
+    "draft": 2025,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Quentin Moore",
+    "team": "WAS",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Ryan Miller",
+    "team": "NYG",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Denzel Boston",
+    "team": "CLE",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Wan'Dale Robinson",
+    "team": "TEN",
+    "draft": 2022,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Lucas Krull",
+    "team": "DEN",
+    "draft": 2022,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Hayden Large",
+    "team": "CHI",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jonah Coleman",
+    "team": "DEN",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Xavier Smith",
+    "team": "LAR",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Van Jefferson",
+    "team": "WAS",
+    "draft": 2020,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Ja'Kobi Lane",
+    "team": "BAL",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Drew Ogletree",
+    "team": "IND",
+    "draft": 2022,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Dennis Houston",
+    "team": "TB",
+    "draft": 2022,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kye Robichaux",
+    "team": "DET",
+    "draft": 2025,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Carter Bradley",
+    "team": "JAX",
+    "draft": 2024,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Samori Toure",
+    "team": "PHI",
+    "draft": 2022,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Carter Runyon",
+    "team": "LV",
+    "draft": 2025,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Skyy Moore",
+    "team": "GB",
+    "draft": 2022,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Courtland Sutton",
+    "team": "DEN",
+    "draft": 2018,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jalin Hyatt",
+    "team": "NYG",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Trey Palmer",
+    "team": "NO",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Courtney Jackson",
+    "team": "TEN",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Zonovan Knight",
+    "team": "ARI",
+    "draft": 2022,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Chuba Hubbard",
+    "team": "CAR",
+    "draft": 2021,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Princeton Fant",
+    "team": "DAL",
+    "draft": 2023,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Devaughn Vele",
+    "team": "NO",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "DT Sheffield",
+    "team": "NYJ",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Harrison Bryant",
+    "team": "SEA",
+    "draft": 2020,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Skyler Bell",
+    "team": "BUF",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Charlie Kolar",
+    "team": "LAC",
+    "draft": 2022,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Lawrence Keys",
+    "team": "DET",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Joshua Simon",
+    "team": "ATL",
+    "draft": 2025,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Ihmir Smith-Marsette",
+    "team": "ARI",
+    "draft": 2021,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Bub Means",
+    "team": "NO",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Terrell Jennings",
+    "team": "NE",
+    "draft": 2024,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kevin Austin",
+    "team": "NO",
+    "draft": 2022,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Dominic Richardson",
+    "team": "DAL",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Lance McCutcheon",
+    "team": "TEN",
+    "draft": 2022,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Michael Mayer",
+    "team": "LV",
+    "draft": 2023,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Malik Davis",
+    "team": "DAL",
+    "draft": 2022,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Trayvon Rudolph",
+    "team": "MIN",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Anthony Firkser",
+    "team": "WAS",
+    "draft": 2017,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Max Klare",
+    "team": "LAR",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Luke Grimm",
+    "team": "LAC",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Sam Hartman",
+    "team": "WAS",
+    "draft": 2024,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "A.T. Perry",
+    "team": "PIT",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Xavier Johnson",
+    "team": "CIN",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Roschon Johnson",
+    "team": "CHI",
+    "draft": 2023,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Junior Bergen",
+    "team": "SF",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Laquon Treadwell",
+    "team": "IND",
+    "draft": 2016,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Sam Howell",
+    "team": "DAL",
+    "draft": 2022,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Caleb Williams",
+    "team": "CHI",
+    "draft": 2024,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Will Kacmarek",
+    "team": "MIA",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Travis Homer",
+    "team": "PIT",
+    "draft": 2019,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tyler Scott",
+    "team": "LAR",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jalen Reagor",
+    "team": "MIA",
+    "draft": 2020,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Max Tomczak",
+    "team": "BUF",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Shane Zylstra",
+    "team": "BUF",
+    "draft": 2021,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Alvin Kamara",
+    "team": "NO",
+    "draft": 2017,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Brandon Johnson",
+    "team": "LV",
+    "draft": 2022,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jarquez Hunter",
+    "team": "LAR",
+    "draft": 2025,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Nikko Remigio",
+    "team": "KC",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Bauer Sharp",
+    "team": "TB",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tip Reiman",
+    "team": "ARI",
+    "draft": 2024,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Oscar Delp",
+    "team": "NO",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Cedrick Wilson",
+    "team": "DET",
+    "draft": 2018,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Ryan Flournoy",
+    "team": "DAL",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Treyvhon Saunders",
+    "team": "HOU",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Luke Schoonmaker",
+    "team": "DAL",
+    "draft": 2023,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Emanuel Wilson",
+    "team": "SEA",
+    "draft": 2023,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "JP Richardson",
+    "team": "CHI",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jacoby Brissett",
+    "team": "ARI",
+    "draft": 2016,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "C.J. Stroud",
+    "team": "HOU",
+    "draft": 2023,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Elijah Higgins",
+    "team": "ARI",
+    "draft": 2023,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kadarius Calloway",
+    "team": "TB",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Mason Rudolph",
+    "team": "PIT",
+    "draft": 2018,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Israel Abanikanda",
+    "team": "DAL",
+    "draft": 2023,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Joel Wilson",
+    "team": "TEN",
+    "draft": 2023,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Greg Dortch",
+    "team": "DET",
+    "draft": 2019,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Da'Quan Felton",
+    "team": "NYJ",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Myles Price",
+    "team": "MIN",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Nate Adkins",
+    "team": "DEN",
+    "draft": 2023,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tank Dell",
+    "team": "HOU",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Marcus Mariota",
+    "team": "WAS",
+    "draft": 2015,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jared Wayne",
+    "team": "HOU",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Travis Kelce",
+    "team": "KC",
+    "draft": 2013,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "JJ Galbreath",
+    "team": "PIT",
+    "draft": 2025,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Darius Slayton",
+    "team": "NYG",
+    "draft": 2019,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Cole Turner",
+    "team": "MIA",
+    "draft": 2022,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Deshaun Watson",
+    "team": "CLE",
+    "draft": 2017,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Nick Mullens",
+    "team": "JAX",
+    "draft": 2017,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Brennan Presley",
+    "team": "LAR",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Malik Benson",
+    "team": "LV",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jawhar Jordan",
+    "team": "HOU",
+    "draft": 2024,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Evan Svoboda",
+    "team": "LAC",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "EJ Smith",
+    "team": "KC",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jalen Milroe",
+    "team": "SEA",
+    "draft": 2025,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Chris Collier",
+    "team": "LV",
+    "draft": 2024,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jalen Brooks",
+    "team": "ARI",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jack Westover",
+    "team": "NE",
+    "draft": 2024,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Stephen Carlson",
+    "team": "CHI",
+    "draft": 2019,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Chig Okonkwo",
+    "team": "WAS",
+    "draft": 2022,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "KeAndre Lambert-Smith",
+    "team": "LAC",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Taylen Green",
+    "team": "CLE",
+    "draft": 2026,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tyrone Broden",
+    "team": "SEA",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tyson Bagent",
+    "team": "CHI",
+    "draft": 2023,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "J. Michael Sturdivant",
+    "team": "GB",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Marquez Valdes-Scantling",
+    "team": "DAL",
+    "draft": 2018,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Rivaldo Fairweather",
+    "team": "ARI",
+    "draft": 2025,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jeshaun Jones",
+    "team": "MIN",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Ted Hurst",
+    "team": "TB",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Joe Royer",
+    "team": "CLE",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Brandon Smith",
+    "team": "PIT",
+    "draft": 2021,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Carsen Ryan",
+    "team": "CLE",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Ethan Conner",
+    "team": "JAX",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Josh Jacobs",
+    "team": "GB",
+    "draft": 2019,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Zach Charbonnet",
+    "team": "SEA",
+    "draft": 2023,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Qadir Ismail",
+    "team": "CHI",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Adrian Martinez",
+    "team": "SF",
+    "draft": 2023,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Johnny Mundt",
+    "team": "PHI",
+    "draft": 2017,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Mac Jones",
+    "team": "SF",
+    "draft": 2021,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Joe Fagnano",
+    "team": "BAL",
+    "draft": 2026,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kaden Wetjen",
+    "team": "PIT",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Drew Allar",
+    "team": "PIT",
+    "draft": 2026,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Brock Bowers",
+    "team": "LV",
+    "draft": 2024,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Ulysses Bentley",
+    "team": "IND",
+    "draft": 2025,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jayden Daniels",
+    "team": "WAS",
+    "draft": 2024,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tom Kennedy",
+    "team": "DET",
+    "draft": 2019,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kevin Coleman",
+    "team": "MIA",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Sam Roush",
+    "team": "CHI",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Luke Altmyer",
+    "team": "DET",
+    "draft": 2026,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Malik Cunningham",
+    "team": "DET",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Danny Gray",
+    "team": "PHI",
+    "draft": 2022,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Dalton Schultz",
+    "team": "HOU",
+    "draft": 2018,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jaylen Wright",
+    "team": "MIA",
+    "draft": 2024,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tanner Arkin",
+    "team": "NE",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jackson Hawes",
+    "team": "BUF",
+    "draft": 2025,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jack Strand",
+    "team": "ATL",
+    "draft": 2026,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Will Sheppard",
+    "team": "GB",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kobe Prentice",
+    "team": "CAR",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Luke Wysong",
+    "team": "MIN",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jalen Moreno-Cropper",
+    "team": "NO",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Ahmani Marshall",
+    "team": "CLE",
+    "draft": 2025,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "TJ Harden",
+    "team": "CLE",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Justin Watson",
+    "team": "HOU",
+    "draft": 2018,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Ja'Lynn Polk",
+    "team": "NO",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jordan Addison",
+    "team": "MIN",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "David Njoku",
+    "team": "LAC",
+    "draft": 2017,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Dillon Bell",
+    "team": "MIN",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Bryson Green",
+    "team": "ARI",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Matt Hibner",
+    "team": "BAL",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "KC Concepcion",
+    "team": "CLE",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Sam Scott",
+    "team": "NYJ",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Daniel Sobkowicz",
+    "team": "HOU",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kyler Murray",
+    "team": "MIN",
+    "draft": 2019,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Raylen Sharpe",
+    "team": "IND",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tanner Hudson",
+    "team": "CIN",
+    "draft": 2018,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Wesley Grimes",
+    "team": "SF",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Beaux Collins",
+    "team": "NYG",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tyler Johnson",
+    "team": "DAL",
+    "draft": 2020,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Mitch Tinsley",
+    "team": "CIN",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Michael Pittman",
+    "team": "PIT",
+    "draft": 2020,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Ray Davis",
+    "team": "BUF",
+    "draft": 2024,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Juwan Johnson",
+    "team": "NO",
+    "draft": 2020,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tez Johnson",
+    "team": "TB",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kolbe Katsis",
+    "team": "DEN",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Lewis Bond",
+    "team": "HOU",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Patrick Gurd",
+    "team": "LV",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Phil Mafah",
+    "team": "DAL",
+    "draft": 2025,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "DK Metcalf",
+    "team": "PIT",
+    "draft": 2019,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Breece Hall",
+    "team": "NYJ",
+    "draft": 2022,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jameson Geers",
+    "team": "ARI",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Noah Whittington",
+    "team": "HOU",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "John Bates",
+    "team": "WAS",
+    "draft": 2021,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Deion Burks",
+    "team": "IND",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Damon Bankston",
+    "team": "NYG",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Ashton Dulin",
+    "team": "IND",
+    "draft": 2019,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "J.K. Dobbins",
+    "team": "DEN",
+    "draft": 2020,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jonathan Taylor",
+    "team": "IND",
+    "draft": 2020,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Drake Maye",
+    "team": "NE",
+    "draft": 2024,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Josh Kattus",
+    "team": "CIN",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "AJ Dillon",
+    "team": "CAR",
+    "draft": 2020,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Devin Culp",
+    "team": "TB",
+    "draft": 2024,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Joseph Manjack",
+    "team": "DEN",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Javonte Williams",
+    "team": "DAL",
+    "draft": 2021,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Cade Stover",
+    "team": "HOU",
+    "draft": 2024,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tyquan Thornton",
+    "team": "KC",
+    "draft": 2022,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Phillip Dorsett",
+    "team": "LV",
+    "draft": 2015,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Colby Parkinson",
+    "team": "LAR",
+    "draft": 2020,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Makai Lemon",
+    "team": "PHI",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Donovan Edwards",
+    "team": "MIA",
+    "draft": 2025,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kenny McIntosh",
+    "team": "SEA",
+    "draft": 2023,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jalen Royals",
+    "team": "KC",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Matthew Golden",
+    "team": "GB",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kendrick Law",
+    "team": "DET",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Dante Pettis",
+    "team": "BUF",
+    "draft": 2018,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tanner McLachlan",
+    "team": "SF",
+    "draft": 2024,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Chris Moore",
+    "team": "BAL",
+    "draft": 2016,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Khalil Herbert",
+    "team": "SF",
+    "draft": 2021,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Casey Washington",
+    "team": "CAR",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Zack Kuntz",
+    "team": "DAL",
+    "draft": 2023,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "KhaDarel Hodge",
+    "team": "SF",
+    "draft": 2018,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Cooper Rush",
+    "team": "ATL",
+    "draft": 2017,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Montrell Washington",
+    "team": "HOU",
+    "draft": 2022,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Pharaoh Brown",
+    "team": "IND",
+    "draft": 2017,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Nick Muse",
+    "team": "DET",
+    "draft": 2022,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Deebo Samuel",
+    "team": "SF",
+    "draft": 2019,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Quincy Skinner",
+    "team": "NYJ",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Elijah Cooks",
+    "team": "CAR",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Deven Thompkins",
+    "team": "LV",
+    "draft": 2022,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Evan Hull",
+    "team": "ARI",
+    "draft": 2023,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Cam Camper",
+    "team": "NYJ",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kaden Prather",
+    "team": "GB",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "McCallan Castles",
+    "team": "GB",
+    "draft": 2024,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Thomas Yassmin",
+    "team": "GB",
+    "draft": 2024,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Trenton Irwin",
+    "team": "SF",
+    "draft": 2019,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "DJ Turner",
+    "team": "HOU",
+    "draft": 2021,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Nick Vannett",
+    "team": "SEA",
+    "draft": 2016,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tejhaun Palmer",
+    "team": "NE",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Stefon Diggs",
+    "team": "WAS",
+    "draft": 2015,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Caden Prieskorn",
+    "team": "CAR",
+    "draft": 2025,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "River Cracraft",
+    "team": "WAS",
+    "draft": 2017,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Mitch Van Vooren",
+    "team": "NE",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Chamon Metayer",
+    "team": "CAR",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Michael Woods",
+    "team": "DEN",
+    "draft": 2022,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Chris Myarick",
+    "team": "LV",
+    "draft": 2019,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Josiah Deguara",
+    "team": "SF",
+    "draft": 2020,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Dare Ogunbowale",
+    "team": "LV",
+    "draft": 2017,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Raheem Blackshear",
+    "team": "DET",
+    "draft": 2022,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Anthony Firkser",
+    "team": "DET",
+    "draft": 2017,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jordan Mims",
+    "team": "MIN",
+    "draft": 2023,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kobe Prentice",
+    "team": "NE",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "TJ Harden",
+    "team": "SEA",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jakobie Keeney-James",
+    "team": "PIT",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Roc Taylor",
+    "team": "CAR",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Trey Sermon",
+    "team": "ATL",
+    "draft": 2021,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jashaun Corbin",
+    "team": "DAL",
+    "draft": 2022,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Austin Reed",
+    "team": "BAL",
+    "draft": 2024,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Dae'Quan Wright",
+    "team": "CLE",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jermaine Terry",
+    "team": "CLE",
+    "draft": 2025,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Isaiah Winstead",
+    "team": "PIT",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Alex Bachman",
+    "team": "LAR",
+    "draft": 2019,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Nick Muse",
+    "team": "ATL",
+    "draft": 2022,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Ben Patterson",
+    "team": "CLE",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jermar Jefferson",
+    "team": "MIN",
+    "draft": 2021,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tre Stewart",
+    "team": "ARI",
+    "draft": 2025,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kyle Trask",
+    "team": "CAR",
+    "draft": 2021,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Craig Reynolds",
+    "team": "WAS",
+    "draft": 2019,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jake Haener",
+    "team": "NYG",
+    "draft": 2023,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Owen Wright",
+    "team": "HOU",
+    "draft": 2023,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "JaMycal Hasty",
+    "team": "NE",
+    "draft": 2020,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kyre Duplessis",
+    "team": "DEN",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Chris Hilton",
+    "team": "GB",
+    "draft": 2026,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Anthony Hankerson",
+    "team": "SEA",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Joshua Dobbs",
+    "team": "DET",
+    "draft": 2017,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Brett Rypien",
+    "team": "HOU",
+    "draft": 2019,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Julian Hicks",
+    "team": "SEA",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Juwann Winfree",
+    "team": "HOU",
+    "draft": 2019,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Cornell Powell",
+    "team": "PIT",
+    "draft": 2021,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Keenan Allen",
+    "team": "IND",
+    "draft": 2013,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jonathan Ward",
+    "team": "BAL",
+    "draft": 2020,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Trayveon Williams",
+    "team": "DET",
+    "draft": 2019,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kisean Johnson",
+    "team": "GB",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Shawn Bowman",
+    "team": "ARI",
+    "draft": 2024,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Lance Mason",
+    "team": "PIT",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tre' McKitty",
+    "team": "WAS",
+    "draft": 2021,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Hassan Haskins",
+    "team": "NE",
+    "draft": 2022,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Ja'Quinden Jackson",
+    "team": "PHI",
+    "draft": 2025,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "D.J. Montgomery",
+    "team": "IND",
+    "draft": 2019,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kyrese Rowan",
+    "team": "DEN",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Ray-Ray McCloud",
+    "team": "CHI",
+    "draft": 2018,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Najee Harris",
+    "team": "NYG",
+    "draft": 2021,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Dominic Richardson",
+    "team": "TEN",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Zamir White",
+    "team": "SF",
+    "draft": 2022,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Darren Waller",
+    "team": "CAR",
+    "draft": 2015,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Beaux Collins",
+    "team": "ATL",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Baylor Cupp",
+    "team": "ARI",
+    "draft": 2024,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Noah Brown",
+    "team": "LV",
+    "draft": 2017,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "D'Ernest Johnson",
+    "team": "TEN",
+    "draft": 2019,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Zay Jones",
+    "team": "HOU",
+    "draft": 2017,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Sterling Shepard",
+    "team": "HOU",
+    "draft": 2016,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Junior Bergen",
+    "team": "NYJ",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "JJ Galbreath",
+    "team": "IND",
+    "draft": 2025,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kayshon Boutte",
+    "team": "HOU",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jaleel McLaughlin",
+    "team": "CLE",
+    "draft": 2023,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Charlie Jones",
+    "team": "NYG",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kenny Fletcher",
+    "team": "IND",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Brenden Bates",
+    "team": "JAX",
+    "draft": 2024,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Khalil Herbert",
+    "team": "ATL",
+    "draft": 2021,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Justin Joly",
+    "team": "MIA",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Brandin Cooks",
+    "team": "SF",
+    "draft": 2014,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Corey Kiner",
+    "team": "NE",
+    "draft": 2025,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Ben VanSumeren",
+    "team": "KC",
+    "draft": 2023,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Max Bredeson",
+    "team": "MIN",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Chandler Brayboy",
+    "team": "NE",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Zach Ertz",
+    "team": "PHI",
+    "draft": 2013,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Brady Russell",
+    "team": "SEA",
+    "draft": 2023,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Nate Carter",
+    "team": "KC",
+    "draft": 2025,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Will Levis",
+    "team": "NYJ",
+    "draft": 2023,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Ronnie Bell",
+    "team": "LV",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Quincy Skinner",
+    "team": "GB",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Zaire Mitchell-Paden",
+    "team": "HOU",
+    "draft": 2022,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kaleb Johnson",
+    "team": "GB",
+    "draft": 2025,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Easton Stick",
+    "team": "TB",
+    "draft": 2019,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tutu Atwell",
+    "team": "LAR",
+    "draft": 2021,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jimmy Horn",
+    "team": "CLE",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Hunter Long",
+    "team": "ARI",
+    "draft": 2021,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Bryce Oliver",
+    "team": "HOU",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jerome Ford",
+    "team": "MIN",
+    "draft": 2022,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tre Watson",
+    "team": "MIA",
+    "draft": 2025,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jack Stoll",
+    "team": "SF",
+    "draft": 2021,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "James Mitchell",
+    "team": "DAL",
+    "draft": 2022,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Davon Booth",
+    "team": "IND",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kedon Slovis",
+    "team": "GB",
+    "draft": 2024,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Isaiah Hodgins",
+    "team": "PIT",
+    "draft": 2020,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Patrick Herbert",
+    "team": "LAC",
+    "draft": 2025,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tyler Goodson",
+    "team": "DAL",
+    "draft": 2022,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jaydon Blue",
+    "team": "PHI",
+    "draft": 2025,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Cody White",
+    "team": "LV",
+    "draft": 2020,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Mark Redman",
+    "team": "GB",
+    "draft": 2025,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Zavier Scott",
+    "team": "CHI",
+    "draft": 2023,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Al-Jay Henderson",
+    "team": "NYJ",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Cedric Tillman",
+    "team": "NO",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Cameron Latu",
+    "team": "NE",
+    "draft": 2023,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Nick Vannett",
+    "team": "BAL",
+    "draft": 2016,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Shedrick Jackson",
+    "team": "BAL",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Connor Heyward",
+    "team": "LV",
+    "draft": 2022,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Cam Grandy",
+    "team": "MIN",
+    "draft": 2024,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Brady Cook",
+    "team": "MIA",
+    "draft": 2025,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Eric Gray",
+    "team": "CLE",
+    "draft": 2023,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Stone Smartt",
+    "team": "NO",
+    "draft": 2022,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "CJ Dippre",
+    "team": "TB",
+    "draft": 2025,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Messiah Swinson",
+    "team": "CLE",
+    "draft": 2024,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tanner Conner",
+    "team": "NE",
+    "draft": 2022,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Gage Larvadain",
+    "team": "BAL",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Cody Hardy",
+    "team": "NYJ",
+    "draft": 2026,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Thomas Odukoya",
+    "team": "KC",
+    "draft": 2022,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Xavier Gipson",
+    "team": "PHI",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "DeeJay Dallas",
+    "team": "MIN",
+    "draft": 2020,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Emari Demercado",
+    "team": "DAL",
+    "draft": 2023,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Theo Wease",
+    "team": "LAC",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kyle McCord",
+    "team": "MIA",
+    "draft": 2025,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Quinn Ewers",
+    "team": "JAX",
+    "draft": 2025,
+    "position": "QB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Hayden Rucci",
+    "team": "LAC",
+    "draft": 2024,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jaret Patterson",
+    "team": "MIN",
+    "draft": 2021,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jackson Meeks",
+    "team": "DET",
+    "draft": 2025,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Ryan Miller",
+    "team": "MIA",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Josiah Deguara",
+    "team": "PHI",
+    "draft": 2020,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jonnu Smith",
+    "team": "GB",
+    "draft": 2017,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Kyrese Rowan",
+    "team": "NO",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Sterling Shepard",
+    "team": "NYJ",
+    "draft": 2016,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Ihmir Smith-Marsette",
+    "team": "CAR",
+    "draft": 2021,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Bub Means",
+    "team": "CLE",
+    "draft": 2024,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Brandon Johnson",
+    "team": "PIT",
+    "draft": 2022,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jarquez Hunter",
+    "team": "MIA",
+    "draft": 2025,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Greg Dortch",
+    "team": "BUF",
+    "draft": 2019,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Darius Slayton",
+    "team": "IND",
+    "draft": 2019,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Zamir White",
+    "team": "NO",
+    "draft": 2022,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Jack Westover",
+    "team": "WAS",
+    "draft": 2024,
+    "position": "TE",
+    "source": "sleeper"
+  },
+  {
+    "name": "Marquez Valdes-Scantling",
+    "team": "LAC",
+    "draft": 2018,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Will Sheppard",
+    "team": "MIA",
+    "draft": 2025,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Ahmani Marshall",
+    "team": "CAR",
+    "draft": 2025,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Tyler Johnson",
+    "team": "NYJ",
+    "draft": 2020,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Mitchell Tinsley",
+    "team": "HOU",
+    "draft": 2023,
+    "position": "WR",
+    "source": "sleeper"
+  },
+  {
+    "name": "Phil Mafah",
+    "team": "NYG",
+    "draft": 2025,
+    "position": "RB",
+    "source": "sleeper"
+  },
+  {
+    "name": "Damon Bankston",
+    "team": "GB",
+    "draft": 2026,
+    "position": "RB",
+    "source": "sleeper"
+  }
+]
