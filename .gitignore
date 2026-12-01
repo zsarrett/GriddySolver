@@ -2,3 +2,4 @@ __pycache__/
 *.pyc
 .claude/
 players_db_backup_before_cleanup.json
+.streamlit/secrets.toml

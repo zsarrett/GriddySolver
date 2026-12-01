@@ -99,6 +99,14 @@ def normalize_talent(raw):
     return None
 
 
+def normalize_team(raw):
+    # Same idea for team abbreviations — the prompt asks for an exact match
+    # against TEAM_TO_DIVISION's keys, but normalize case defensively and
+    # return None (not a guess) rather than feed Player() a bad team code.
+    raw = (raw or "").strip().upper()
+    return raw if raw in TEAM_TO_DIVISION else None
+
+
 def assign_detections_to_slots(detections):
     # Distributes the flat list of 9 detected players across the 9 UI slots
     # by position, matching SLOT_POSITIONS. Order within a position doesn't
@@ -248,21 +256,42 @@ with st.expander("Read board from a screenshot"):
 
             if detections:
                 assignment, leftover = assign_detections_to_slots(detections)
+                unresolved = []
                 for slot, d in assignment.items():
                     st.session_state[f"name_{slot}"] = d.get("name", "")
+
+                    # Everything needed to build this player comes straight off
+                    # the card — no database match required. These land in the
+                    # same manual-entry fields player_slot() already shows
+                    # whenever a typed name has no database match, which this
+                    # name almost never will (the game's card names don't
+                    # correspond to real NFL names in players_db.json).
+                    team = normalize_team(d.get("team"))
+                    if team:
+                        st.session_state[f"team_{slot}"] = team
+                    else:
+                        unresolved.append(f"{d.get('name', '?')} (team '{d.get('team')}' not recognized)")
+
+                    try:
+                        st.session_state[f"draft_{slot}"] = int(d.get("draft"))
+                    except (TypeError, ValueError):
+                        unresolved.append(f"{d.get('name', '?')} (no readable draft year)")
+
                     talent = normalize_talent(d.get("rarity"))
                     if talent:
                         st.session_state[f"talent_{slot}"] = talent
-                    if slot in ("FLEX1", "FLEX2"):
-                        detected_pos = (d.get("position") or "").strip().upper()
-                        if detected_pos in SLOT_POSITIONS[slot]:
-                            st.session_state[f"pos_{slot}"] = detected_pos
+
+                    detected_pos = (d.get("position") or "").strip().upper()
+                    if slot in ("FLEX1", "FLEX2") and detected_pos in SLOT_POSITIONS[slot]:
+                        st.session_state[f"pos_{slot}"] = detected_pos
 
                 if len(detections) != 9:
                     st.warning(f"Expected 9 players but detected {len(detections)} — double check the slots below.")
                 if leftover:
                     names = ", ".join(d.get("name", "?") for d in leftover)
                     st.warning(f"Couldn't fit these into a slot (too many at one position): {names}. Add them manually below if needed.")
+                if unresolved:
+                    st.warning("Couldn't fully read these — fill in the missing field(s) in their slot below: " + "; ".join(unresolved))
                 st.success("Board read — review the slots below (especially any flagged with a warning) before solving.")
 
 # Three rows approximating the real board's shape (see board.py's COORDS):
