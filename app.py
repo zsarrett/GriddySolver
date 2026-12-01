@@ -11,6 +11,8 @@
 # of the 9 players you pick, so the optimized lineup may place a player in a
 # different slot than the one you typed their name into.
 
+import os
+
 import requests
 import streamlit as st
 
@@ -19,6 +21,7 @@ from player_input import load_database, save_database, search_players, entry_exi
 from solver import solve
 from board import build_board_figure
 import nfl_import
+import vision_import
 
 st.set_page_config(page_title="Griddy Lineup Solver", layout="wide")
 
@@ -83,6 +86,45 @@ def option_label(entry):
     # How a database entry is displayed in dropdowns/captions, e.g.
     # "Patrick Mahomes: KC QB (2017)".
     return f"{entry['name']}: {entry['team']} {entry['position']} ({entry['draft']})"
+
+
+def normalize_talent(raw):
+    # Vision output could come back with different casing ("platinum") than
+    # our canonical tier names — match case-insensitively, return None (not
+    # a guess) if it doesn't match any known tier.
+    raw = (raw or "").strip().lower()
+    for choice in TALENT_CHOICES:
+        if raw == choice.lower():
+            return choice
+    return None
+
+
+def assign_detections_to_slots(detections):
+    # Distributes the flat list of 9 detected players across the 9 UI slots
+    # by position, matching SLOT_POSITIONS. Order within a position doesn't
+    # matter since solve() re-optimizes placement anyway (see the note at
+    # the top of this file) — this is just about getting names into boxes
+    # that will accept them. Returns (slot -> detection, leftover detections
+    # that didn't fit anywhere, e.g. because vision mis-detected a count).
+    pools = {"QB": [], "RB": [], "WR": [], "TE": []}
+    for d in detections:
+        pos = (d.get("position") or "").strip().upper()
+        if pos in pools:
+            pools[pos].append(d)
+
+    assignment = {}
+    for slot, allowed in SLOT_POSITIONS.items():
+        if len(allowed) == 1:
+            pos = allowed[0]
+            if pools[pos]:
+                assignment[slot] = pools[pos].pop(0)
+
+    leftover = pools["QB"] + pools["RB"] + pools["WR"] + pools["TE"]
+    for slot in ["FLEX1", "FLEX2"]:
+        if leftover:
+            assignment[slot] = leftover.pop(0)
+
+    return assignment, leftover
 
 
 def player_slot(key):
@@ -174,6 +216,54 @@ st.caption(
     "The layout below just mirrors the board's shape for picking your 9 players; "
     "Solve still searches every arrangement and may place them in different slots than shown here."
 )
+
+# Screenshot-reading: sends the uploaded image to Claude's vision API to
+# extract the 9 players (name/position/rarity), then pre-fills the slot
+# widgets below. Must run before the slot grid renders — Streamlit only
+# accepts a session_state write for a widget's key before that widget is
+# instantiated in the same script run, not after.
+with st.expander("Read board from a screenshot"):
+    api_key = st.secrets.get("ANTHROPIC_API_KEY") if hasattr(st, "secrets") else None
+    if not api_key:
+        api_key = os.environ.get("ANTHROPIC_API_KEY")
+    if not api_key:
+        api_key = st.text_input(
+            "Anthropic API key",
+            type="password",
+            key="vision_api_key",
+            help="Get one at console.anthropic.com. Only kept for this browser session, never saved to disk.",
+        )
+
+    uploaded = st.file_uploader("Upload a screenshot of your board", type=["png", "jpg", "jpeg"])
+    if uploaded and st.button("Read Board"):
+        if not api_key:
+            st.error("Enter an Anthropic API key first.")
+        else:
+            with st.spinner("Reading the board..."):
+                try:
+                    detections = vision_import.read_board_image(uploaded.getvalue(), uploaded.type, api_key)
+                except Exception as e:
+                    st.error(f"Couldn't read the image: {e}")
+                    detections = None
+
+            if detections:
+                assignment, leftover = assign_detections_to_slots(detections)
+                for slot, d in assignment.items():
+                    st.session_state[f"name_{slot}"] = d.get("name", "")
+                    talent = normalize_talent(d.get("rarity"))
+                    if talent:
+                        st.session_state[f"talent_{slot}"] = talent
+                    if slot in ("FLEX1", "FLEX2"):
+                        detected_pos = (d.get("position") or "").strip().upper()
+                        if detected_pos in SLOT_POSITIONS[slot]:
+                            st.session_state[f"pos_{slot}"] = detected_pos
+
+                if len(detections) != 9:
+                    st.warning(f"Expected 9 players but detected {len(detections)} — double check the slots below.")
+                if leftover:
+                    names = ", ".join(d.get("name", "?") for d in leftover)
+                    st.warning(f"Couldn't fit these into a slot (too many at one position): {names}. Add them manually below if needed.")
+                st.success("Board read — review the slots below (especially any flagged with a warning) before solving.")
 
 # Three rows approximating the real board's shape (see board.py's COORDS):
 # RB1/WR1 wide up top, the four QB/FLEX slots across the middle,
