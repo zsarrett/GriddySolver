@@ -32,7 +32,12 @@ For each player card visible on the board, identify:
 - "team": the player's NFL team, as one of these exact abbreviations: {VALID_TEAMS}
 - "position": one of QB, RB, WR, TE based on the position shown on the card
 - "draft": the draft year shown on the card, as a 4-digit number
-- "rarity": one of Bronze, Silver, Gold, Platinum, Hero based on the card's color/border/rarity badge
+- "rarity": the card's rarity tier, determined ONLY by the card's overall background color/material — ignore the star rating shown at the bottom of the card, that is a separate stat and NOT the rarity. Use exactly one of:
+  - "Bronze": reddish-brown / rust / copper-colored card background
+  - "Silver": gray / white metallic card background
+  - "Gold": bright yellow/gold card background
+  - "Platinum": purple / violet gradient card background
+  - "Hero": blue/cyan crystalline card background with a sparkle or shimmer effect — visually the most special-looking card, distinct from all the others
 
 There should be exactly 9 player cards. Respond with ONLY a JSON array of objects with keys "name", "team", "position", "draft", "rarity" — no other text, no markdown formatting, no code fences."""
 
@@ -52,7 +57,15 @@ def read_board_image(image_bytes, media_type, api_key):
     b64 = base64.standard_b64encode(image_bytes).decode("utf-8")
     response = client.messages.create(
         model=VISION_MODEL,
-        max_tokens=1024,
+        max_tokens=2048,
+        # This is a straightforward extraction task, not one that benefits
+        # from reasoning — and Sonnet 5 runs extended thinking by default
+        # unless told otherwise. With thinking on, a long "thinking" block
+        # could burn through max_tokens before any text got written at all,
+        # which is exactly what caused the earlier "couldn't read the image"
+        # failures with no error detail (an empty response had nothing to
+        # extract). Disabling it removes that failure mode and is faster/cheaper.
+        thinking={"type": "disabled"},
         messages=[{
             "role": "user",
             "content": [
@@ -61,5 +74,7 @@ def read_board_image(image_bytes, media_type, api_key):
             ],
         }],
     )
-    text = next(block.text for block in response.content if block.type == "text")
-    return _extract_json(text)
+    text_blocks = [block.text for block in response.content if block.type == "text"]
+    if not text_blocks:
+        raise ValueError(f"Model returned no text (stop_reason: {response.stop_reason})")
+    return _extract_json("".join(text_blocks))
